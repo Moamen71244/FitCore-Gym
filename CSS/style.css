@@ -5,6 +5,7 @@ html{
 body {
     padding: 0;
     margin: 0;
+    font-family:  ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 .img{
     width: 50%;
@@ -58,10 +59,15 @@ div img {
 }
 
 .heading {
-    text-align: center;
     padding-block: 20px;
     width: 60%;
     margin: auto;
+}
+.text-align-center{
+    text-align: center;
+}
+.text-align-L{
+    text-align: left;
 }
 .heading h2{
     font-size: 40px;
@@ -81,9 +87,6 @@ a{
 }
 h3,h4{
     margin-bottom: 10px;
-}
-.text-align-L{
-    text-align: left;
 }
 .line-h{
     line-height: 1.5;
@@ -108,7 +111,7 @@ h3,h4{
     margin: 0;
 }
 .section-1 .container .hero-content .hero-heading p{
-    line-height: 2;
+    line-height: 1.5;
 }
 .hero-content {
     width: 50%;
@@ -124,7 +127,6 @@ h3,h4{
 
 .card {
     width: calc(100%/3 - 55px);
-    text-align: center;
     padding-inline: 20px;
     padding-block: 20px;
     border-radius: 30px;
@@ -236,7 +238,6 @@ h3,h4{
 }
 
 .section-3 .container .all-cards .card  .info{
-    text-align: left;
     width: 80%;
 }
 .section-3 .container .all-cards .card  .info .personal .name {
@@ -257,7 +258,6 @@ h3,h4{
 }
 .analysis .data{
     width: 25%;
-    text-align: center;
 }
 .analysis .data h3{
     font-size: 40px;
@@ -316,9 +316,6 @@ h3,h4{
     padding: 16px;
     font-size: 20px;
     font-weight: bold;
-}
-.form p{
-    text-align: center;
 }
 
 
